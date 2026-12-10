@@ -1,0 +1,178 @@
+[
+ {
+  "id": "pim",
+  "n": "B1",
+  "brand": "1913 Group",
+  "tag": "Back of house",
+  "title": "PIM migration to SaaS",
+  "metric": "The system every product passes through, moved without the customer noticing.",
+  "eyebrow": "1913 Group · Product data",
+  "tags": ["Akeneo PIM", "Category trees", "Change management"],
+  "bg": "#2f5a48",
+  "ink": "#eaf4ec",
+  "visual": "rollout",
+  "schema": {
+   "nodes": [
+    {"name": "Industrial systems", "kind": "Source", "does": "Products, codes and technical data are born here."},
+    {"name": "Akeneo", "kind": "PIM", "does": "Enrichment: attributes, categories, what a product needs to be published."},
+    {"name": "Commerce · CMS · SEO", "kind": "Downstream", "does": "SAP Commerce Cloud, content and search each take the product for their own job."},
+    {"name": "Front-end", "kind": "Customer", "does": "Calls the data that went through the whole flow."}
+   ],
+   "hops": ["raw product data", "enriched product", "what the page shows"],
+   "key": 0,
+   "note": "The PIM sits in the middle: moving it means every arrow on this line is rebuilt and tested."
+  },
+  "copy": {
+   "en": {
+    "context": "Akeneo, the PIM, is the Group’s main source of product enrichment: what it holds is what ends up on the site. The old installed version had large operational and technical limits, and the volume of products and attributes had become enormous. Moving it to SaaS touched almost every system in a product’s digital life.",
+    "role": "I managed the migration with my team of catalog product owners and IT, across every back-end and front-end stream and many business teams.",
+    "did": [["Rebuilt", "Rebuilt the brands’ category trees, with customisations that gave the Digital Business teams far more autonomy."], ["Kept", "Kept every existing function and added what users had asked for over time: a faster, more intuitive interface."], ["Trained", "Ran onboarding and training for every brand and impacted stream (e-commerce, digital retail, marketplaces), at HQ and in the regions."]],
+    "outcome": "Live for Church’s and Car Shoe, all the Group’s Digital Retail apps and every marketplace channel; Prada and Miu Miu e-commerce come next. On the site nothing changes: only the source behind it.",
+    "learned": "A back-end migration is a change-management project: the system moves once, but every team has to change how it works."
+   },
+   "it": {
+    "context": "Akeneo, il PIM, è la fonte principale di arricchimento prodotto del Gruppo: quello che contiene è quello che finisce sul sito. La vecchia versione installata aveva grossi limiti operativi e tecnici, e il volume di prodotti e attributi era diventato enorme. Portarlo in SaaS ha toccato quasi tutti i sistemi della vita digitale di un prodotto.",
+    "role": "Ho gestito la migrazione con il mio team di catalog product owner e IT, su tutti gli stream back-end e front-end e con molti team di business.",
+    "did": [["Ricostruito", "Ho ricostruito gli alberi categoria dei brand, con personalizzazioni che hanno dato molta più autonomia ai team Digital Business."], ["Mantenuto", "Ho mantenuto tutte le funzioni esistenti e aggiunto quello che gli utenti chiedevano da tempo: un’interfaccia più veloce e intuitiva."], ["Formato", "Ho fatto onboarding e formazione per tutti i brand e gli stream coinvolti (e-commerce, digital retail, marketplace), in HQ e nelle region."]],
+    "outcome": "Live per Church’s e Car Shoe, per tutte le app Digital Retail del Gruppo e per ogni canale marketplace; poi toccherà all’e-commerce Prada e Miu Miu. Sul sito non cambia nulla: solo la fonte che c’è dietro.",
+    "learned": "Una migrazione back-end è un progetto di change management: il sistema si sposta una volta, ma ogni team deve cambiare il modo in cui lavora."
+   }
+  },
+  "it": {
+   "title": "Migrazione del PIM in SaaS",
+   "metric": "Il sistema da cui passa ogni prodotto, migrato senza che il cliente se ne accorga.",
+   "schema": {
+    "nodes": [{"kind": "Origine", "does": "Qui nascono prodotti, codici e dati tecnici."}, {"kind": "PIM", "does": "Arricchimento: attributi, categorie, cosa serve a un prodotto per essere pubblicato."}, {"kind": "Valle", "does": "SAP Commerce Cloud, contenuti e search prendono il prodotto, ognuno per il suo lavoro."}, {"kind": "Cliente", "does": "Richiama i dati passati per tutto il flusso."}],
+    "hops": ["dati prodotto grezzi", "prodotto arricchito", "quello che mostra la pagina"],
+    "note": "Il PIM sta nel mezzo: spostarlo significa ricostruire e testare ogni freccia di questa linea."
+   }
+  }
+ },
+ {
+  "id": "mkt",
+  "n": "B2",
+  "brand": "1913 Group",
+  "tag": "Back of house",
+  "title": "Marketplace set-up",
+  "metric": "From thousands of classification rules to about a hundred.",
+  "eyebrow": "1913 Group · Marketplaces",
+  "tags": ["Classification rules", "Category trees", "Partner feeds"],
+  "bg": "#2c4677",
+  "ink": "#eef3ff",
+  "visual": "rules",
+  "schema": {
+   "nodes": [
+    {"name": "Akeneo", "kind": "PIM", "does": "Products and their attributes."},
+    {"name": "Classification rules", "kind": "Rules", "does": "About a hundred rules place each product in its brand’s marketplace tree."},
+    {"name": "Marketplace hub", "kind": "Integration", "does": "The platform between the PIM and each partner’s software."},
+    {"name": "Partner feeds", "kind": "Marketplaces", "does": "20+ partners receive the assortment in their own categories."}
+   ],
+   "hops": ["product and attributes", "marketplace category", "partner mapping"],
+   "key": 0,
+   "note": "The marketplace tree is now its own: what the brand sites do no longer decides what a partner receives."
+  },
+  "copy": {
+   "en": {
+    "context": "The Group sends 20–30k products to more than 20 marketplace partners. Their classification depended entirely on the brands’ own e-commerce sites: a category that should not appear in the direct channels, or one that did not match a partner’s mapping, was hard or impossible to handle.",
+    "role": "I owned the project. Most marketplace work runs through the Catalog team (product owners and IT) and the marketplace hub, the platform between the PIM and the partners’ software.",
+    "did": [["Exported", "Pulled every category and the thousands of classification rules of the direct channels out of the PIM."], ["Mapped", "Built exhaustive files with every category relevant to third parties, every rule and the logic behind it."], ["Co-designed", "Worked through them with the marketplace teams, so they could see their new operating base and define the requirements that mattered to them."]],
+    "outcome": "About a hundred rules now cover all the logic, with a dedicated marketplace tree per brand. No more blocking categories from being sent; errors and changes are fixed in autonomy. Live for every marketplace stream with the SaaS migration.",
+    "learned": "You can only simplify what you have written down: every rule had to be on the table before any could go."
+   },
+   "it": {
+    "context": "Il Gruppo manda 20–30k prodotti a più di 20 partner marketplace. La loro classificazione dipendeva in tutto dai siti e-commerce dei brand: una categoria che non doveva comparire nei canali diretti, o che non combaciava con il mapping di un partner, era difficile o impossibile da gestire.",
+    "role": "Ero owner del progetto. Gran parte del lavoro sui marketplace passa dal team Catalog (product owner e IT) e dal marketplace hub, la piattaforma tra il PIM e i software dei partner.",
+    "did": [["Esportato", "Ho estratto dal PIM tutte le categorie e le migliaia di regole di classificazione dei canali diretti."], ["Mappato", "Ho costruito file completi con ogni categoria rilevante per le terze parti, ogni regola e la logica dietro."], ["Co-progettato", "Li ho ripercorsi con i team marketplace, perché vedessero la loro nuova base operativa e definissero i requisiti che contavano per loro."]],
+    "outcome": "Un centinaio di regole coprono tutta la logica, con un albero marketplace dedicato per ogni brand. Niente più categorie da bloccare; errori e cambi si correggono in autonomia. Live per tutti gli stream marketplace con la migrazione in SaaS.",
+    "learned": "Si semplifica solo quello che si è messo per iscritto: ogni regola doveva essere sul tavolo prima di poterne togliere una."
+   }
+  },
+  "it": {
+   "title": "Set-up dei marketplace",
+   "metric": "Da migliaia di regole di classificazione a un centinaio.",
+   "schema": {
+    "nodes": [{"kind": "PIM", "does": "I prodotti e i loro attributi."}, {"kind": "Regole", "does": "Un centinaio di regole mettono ogni prodotto nell’albero marketplace del suo brand."}, {"kind": "Integrazione", "does": "La piattaforma tra il PIM e il software di ogni partner."}, {"kind": "Marketplace", "does": "Oltre 20 partner ricevono l’assortimento nelle loro categorie."}],
+    "hops": ["prodotto e attributi", "categoria marketplace", "mapping del partner"],
+    "note": "L’albero marketplace ora è suo: quello che fanno i siti dei brand non decide più cosa riceve un partner."
+   }
+  }
+ },
+ {
+  "id": "sort",
+  "n": "B3",
+  "brand": "1913 Group",
+  "tag": "Back of house",
+  "title": "E-merchandising sorting tool",
+  "metric": "Phase 2 of the tool every market uses to order its category pages.",
+  "eyebrow": "1913 Group · Internal tools",
+  "tags": ["Requirements", "Testing", "Training"],
+  "bg": "#a8452e",
+  "ink": "#fff1e8",
+  "visual": "sort",
+  "copy": {
+   "en": {
+    "context": "An internal tool used by brand users and e-merchandisers in every market to set the order of products on category pages. The first version came before me. The old experience sorted slowly, moved product cards clumsily, applied boost strategies inaccurately and never copied a sort order from another category or country precisely.",
+    "role": "I managed phase 2, the redesign from the old experience to the new one, within the Catalog product owners and IT. The merchandisers co-created the requirements, the Design team drew the interface, IT and DevOps built it.",
+    "did": [["Specified", "Validated the merchandisers’ requirements and wrote the functional stories, keeping development aligned as they evolved."], ["Tested", "Ran the testing of every feature with IT and the business, and managed the bugs."], ["Trained", "Trained HQ and the US and Asia regions directly, and supported HQ in training the others."]],
+    "outcome": "All four pain points addressed, plus new features and an interface built around daily operations.",
+    "learned": "Internal tools have customers too: the merchandiser’s ten-second task, repeated hundreds of times a day, is the product."
+   },
+   "it": {
+    "context": "Un tool interno usato dagli utenti dei brand e dagli e-merchandiser di ogni mercato per decidere l’ordine dei prodotti nelle pagine categoria. La prima versione è nata prima di me. La vecchia esperienza ordinava lentamente, spostava le card in modo macchinoso, applicava i boost in modo impreciso e non copiava mai con precisione l’ordine da un’altra categoria o da un altro paese.",
+    "role": "Ho gestito la fase 2, il redesign dalla vecchia alla nuova esperienza, con i catalog product owner e l’IT. I merchandiser hanno co-creato i requisiti, il team Design ha disegnato l’interfaccia, IT e DevOps l’hanno sviluppata.",
+    "did": [["Specificato", "Ho validato i requisiti dei merchandiser e scritto le storie funzionali, tenendo allineato lo sviluppo mentre cambiavano."], ["Testato", "Ho gestito il test di ogni funzione con IT e business, e i bug."], ["Formato", "Ho formato direttamente l’HQ e le region US e Asia, e supportato l’HQ nella formazione delle altre."]],
+    "outcome": "Risolti tutti e quattro i problemi, con funzioni nuove e un’interfaccia pensata per il lavoro di tutti i giorni.",
+    "learned": "Anche i tool interni hanno clienti: il gesto di dieci secondi del merchandiser, ripetuto centinaia di volte al giorno, è il prodotto."
+   }
+  },
+  "it": {"title": "Tool di sorting per l’e-merchandising", "metric": "La fase 2 del tool con cui ogni mercato ordina le sue pagine categoria."}
+ },
+ {
+  "id": "vrs",
+  "n": "B4",
+  "brand": "1913 Group",
+  "tag": "Back of house",
+  "title": "Versace product data integration",
+  "metric": "A new brand in the Group’s PIM, and a team that knows how to drive it.",
+  "eyebrow": "1913 Group · Versace",
+  "tags": ["Migration", "Onboarding", "Akeneo PIM"],
+  "bg": "#c9a227",
+  "ink": "#1a1816",
+  "visual": "sessions",
+  "schema": {
+   "nodes": [
+    {"name": "Versace system", "kind": "Source", "does": "Versace’s product information today."},
+    {"name": "Akeneo", "kind": "Group PIM", "does": "Where Versace products are enriched, like every other brand’s."},
+    {"name": "Commerce · front-end", "kind": "Downstream", "does": "Driven by what the PIM publishes."}
+   ],
+   "hops": ["product data, migrated", "enriched product"],
+   "key": 0,
+   "note": "The migration moves the data; the onboarding makes sure the team can work on it the day it lands."
+  },
+  "copy": {
+   "en": {
+    "context": "After Versace joined the Group, its product information system has to migrate into the Group’s PIM.",
+    "role": "I work with internal IT and Versace’s business and IT teams on the migration, and I onboarded the Versace business team, five to ten people, on the PIM.",
+    "did": [["Designed", "Designed a structured onboarding programme in four sessions."], ["Explained", "Covered master data flows, enrichment, the publication lifecycle and non-industrial attributes."], ["Connected", "Showed how the PIM drives the downstream systems, so every choice in the PIM is read in its effect on the site."]],
+    "outcome": "The Versace team knows the core functions of the PIM and how they reach the site; the migration is in progress.",
+    "learned": "Explaining a system to new users is the fastest way to find where it is still unclear."
+   },
+   "it": {
+    "context": "Con l’ingresso di Versace nel Gruppo, il suo sistema di informazioni prodotto deve migrare nel PIM del Gruppo.",
+    "role": "Lavoro con l’IT interno e con i team business e IT di Versace sulla migrazione, e ho fatto l’onboarding sul PIM del team business Versace, da cinque a dieci persone.",
+    "did": [["Progettato", "Ho progettato un percorso di onboarding strutturato in quattro sessioni."], ["Spiegato", "Ho coperto i flussi di master data, l’arricchimento, il ciclo di pubblicazione e gli attributi non industriali."], ["Collegato", "Ho mostrato come il PIM guida i sistemi a valle, così ogni scelta nel PIM si legge nel suo effetto sul sito."]],
+    "outcome": "Il team Versace conosce le funzioni principali del PIM e come arrivano al sito; la migrazione è in corso.",
+    "learned": "Spiegare un sistema a chi è nuovo è il modo più rapido per trovare dove non è ancora chiaro."
+   }
+  },
+  "it": {
+   "title": "Integrazione dei dati prodotto Versace",
+   "metric": "Un nuovo brand nel PIM del Gruppo, e un team che sa guidarlo.",
+   "schema": {
+    "nodes": [{"kind": "Origine", "does": "Le informazioni prodotto di Versace oggi."}, {"kind": "PIM di Gruppo", "does": "Dove i prodotti Versace vengono arricchiti, come quelli di ogni altro brand."}, {"kind": "Valle", "does": "Guidati da quello che il PIM pubblica."}],
+    "hops": ["dati prodotto, migrati", "prodotto arricchito"],
+    "note": "La migrazione sposta i dati; l’onboarding fa sì che il team ci possa lavorare dal giorno in cui arrivano."
+   }
+  }
+ }
+]

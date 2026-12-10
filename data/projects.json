@@ -1,0 +1,771 @@
+[
+ {
+  "id": "01",
+  "brand": "Miu Miu",
+  "title": "Cross-⁠Selling & Product Matching",
+  "metric": "Complementary products, paired the way the collection is built.",
+  "line": [
+   "Cross-Selling",
+   "Miu Miu"
+  ],
+  "object": "pair",
+  "poster": "Cross-Selling",
+  "bg": "#e8451f",
+  "ink": "#fff3e4",
+  "flow": [
+   "Akeneo",
+   "Algolia",
+   "SAP CC",
+   "PDP"
+  ],
+  "schema": {
+   "nodes": [
+    {
+     "name": "Akeneo",
+     "kind": "PIM",
+     "does": "Pairing rules and product relationships: shared season, silhouette, complementary category."
+    },
+    {
+     "name": "Algolia",
+     "kind": "Search & discovery",
+     "does": "Ranks the pairings by relevance among the merchandisers’ choices, at the moment of display."
+    },
+    {
+     "name": "SAP CC",
+     "kind": "Commerce",
+     "does": "Shows the pairings on the product page, ready to add to the bag."
+    },
+    {
+     "name": "Google Analytics",
+     "kind": "Analytics",
+     "does": "Measures how the pairings are used."
+    }
+   ],
+   "hops": [
+    "product relationships",
+    "ranked pairings",
+    "what gets added"
+   ],
+   "note": "The pairing logic lives in the PIM, so the recommendations reflect how the collection is really built."
+  },
+  "copy": {
+   "en": {
+    "context": "Miu Miu product pages suggest pieces that go with the one the customer is looking at. The pairings have to follow the logic of the collection, not a generic “people also bought”, and they have to work across every category and market the brand sells online.",
+    "role": "I owned the product-data side: how pairing rules and product relationships are structured in the PIM, within a team of e-commerce, digital merchandising and IT.",
+    "did": [
+     [
+      "Structured",
+      "Defined product relationships in the PIM from shared season, silhouette and complementary category."
+     ],
+     [
+      "Ranked",
+      "Aligned with the search team so the pairings are ranked by relevance among the merchandisers’ choices."
+     ],
+     [
+      "Followed up",
+      "Checked that the pairings reached the product page through the commerce platform, ready to add to the bag."
+     ]
+    ],
+    "outcome": "The recommendations now reflect how the collection is really built, and merchandisers change them by changing data in the PIM, not code.",
+    "learned": "A recommendation is only as good as the product data behind it."
+   },
+   "it": {
+    "context": "Le pagine prodotto Miu Miu suggeriscono i capi che stanno bene con quello che il cliente sta guardando. Gli abbinamenti devono seguire la logica della collezione, non un generico “altri hanno comprato anche”, e funzionare in tutte le categorie e i mercati in cui il brand vende online.",
+    "role": "Ho seguito la parte dati prodotto: come regole di abbinamento e relazioni tra prodotti sono strutturate nel PIM, in un team con e-commerce, digital merchandising e IT.",
+    "did": [
+     [
+      "Strutturato",
+      "Ho definito le relazioni tra prodotti nel PIM partendo da stagione, silhouette e categoria complementare."
+     ],
+     [
+      "Ordinato",
+      "Mi sono allineato con il team search perché gli abbinamenti fossero ordinati per rilevanza tra le scelte dei merchandiser."
+     ],
+     [
+      "Seguito",
+      "Ho verificato che gli abbinamenti arrivassero in pagina prodotto attraverso la piattaforma commerce, pronti per il carrello."
+     ]
+    ],
+    "outcome": "Le raccomandazioni riflettono come è davvero costruita la collezione, e i merchandiser le cambiano modificando i dati nel PIM, non il codice.",
+    "learned": "Una raccomandazione vale quanto i dati prodotto che ha dietro."
+   }
+  },
+  "it": {
+   "title": "Cross-Selling e abbinamento prodotti",
+   "metric": "Prodotti complementari, abbinati come è costruita la collezione.",
+   "line": [
+    "Cross-Selling",
+    "Miu Miu"
+   ],
+   "schema": {
+    "nodes": [
+     {
+      "kind": "PIM",
+      "does": "Regole di abbinamento e relazioni tra prodotti: stessa stagione, silhouette, categoria complementare."
+     },
+     {
+      "kind": "Search e discovery",
+      "does": "Ordina gli abbinamenti per rilevanza tra le scelte dei merchandiser, al momento della visualizzazione."
+     },
+     {
+      "kind": "Commerce",
+      "does": "Mostra gli abbinamenti in pagina prodotto, pronti per il carrello."
+     },
+     {
+      "kind": "Analytics",
+      "does": "Misura come vengono usati gli abbinamenti."
+     }
+    ],
+    "hops": [
+     "relazioni tra prodotti",
+     "abbinamenti ordinati",
+     "cosa finisce nel carrello"
+    ],
+    "note": "La logica di abbinamento vive nel PIM, così le raccomandazioni riflettono come è davvero costruita la collezione."
+   }
+  }
+ },
+ {
+  "id": "02",
+  "brand": "Prada",
+  "title": "Notify Me",
+  "metric": "A sold-out page that keeps the customer instead of losing them.",
+  "line": [
+   "Notify Me",
+   "Prada"
+  ],
+  "object": "bell",
+  "poster": "Notify Me",
+  "bg": "#0f6b5e",
+  "ink": "#eafff6",
+  "flow": [
+   "Order management",
+   "Akeneo",
+   "PDP CTA",
+   "CRM",
+   "Inbox"
+  ],
+  "schema": {
+   "nodes": [
+    {
+     "name": "Order management",
+     "kind": "OMS",
+     "does": "The real-time stock signal."
+    },
+    {
+     "name": "Akeneo",
+     "kind": "PIM",
+     "does": "CTA logic and availability flags, SKU by SKU."
+    },
+    {
+     "name": "E-commerce",
+     "kind": "Commerce",
+     "does": "Turns Add to Cart into Notify Me on the product page."
+    },
+    {
+     "name": "CRM",
+     "kind": "CRM",
+     "does": "Captures the request, confirms it, holds it for up to four weeks."
+    },
+    {
+     "name": "Inbox",
+     "kind": "Customer",
+     "does": "Back in the funnel the moment stock returns."
+    }
+   ],
+   "hops": [
+    "sold out / back in stock",
+    "CTA state per SKU",
+    "a sign-up",
+    "confirmation, then restock"
+   ],
+   "key": 0,
+   "note": "One live stock signal drives the change, so an out-of-stock page captures demand instead of losing it."
+  },
+  "copy": {
+   "en": {
+    "context": "When a product sells out, its page used to be a dead end. Notify Me turns Add to Cart into a request to be told when stock returns, so the demand is kept instead of lost.",
+    "role": "I worked on the system integration and the stock logic, across PIM, order management, front-end and CRM, within a team of product owners, IT and CRM. Performance data belongs to another team, so there are no numbers here.",
+    "did": [
+     [
+      "Mapped",
+      "Drew the flow across PIM, order management, front-end and CRM, system by system."
+     ],
+     [
+      "Defined",
+      "Specified the stock signal and the per-SKU flags that switch the button on the product page."
+     ],
+     [
+      "Separated",
+      "Set two expiry clocks for phase 2: one at product level, one at subscriber level."
+     ]
+    ],
+    "outcome": "Out-of-stock pages capture a sign-up, the customer gets a confirmation, and returns to the page when stock comes back. Phase 2 is in progress.",
+    "learned": "One live stock signal can change a whole page, if every system agrees on what it means."
+   },
+   "it": {
+    "context": "Quando un prodotto andava esaurito, la sua pagina era un vicolo cieco. Notify Me trasforma Aggiungi al carrello in una richiesta di avviso al ritorno in stock, così la domanda viene trattenuta invece che persa.",
+    "role": "Ho lavorato sull’integrazione tra sistemi e sulla logica di stock, tra PIM, order management, front-end e CRM, in un team di product owner, IT e CRM. I dati di performance sono di un altro team, quindi qui non ci sono numeri.",
+    "did": [
+     [
+      "Mappato",
+      "Ho disegnato il flusso tra PIM, order management, front-end e CRM, sistema per sistema."
+     ],
+     [
+      "Definito",
+      "Ho specificato il segnale di stock e i flag per SKU che cambiano il pulsante in pagina prodotto."
+     ],
+     [
+      "Separato",
+      "Per la fase 2 ho previsto due scadenze distinte: una a livello di prodotto, una a livello di iscritto."
+     ]
+    ],
+    "outcome": "Le pagine esaurite raccolgono un’iscrizione, il cliente riceve una conferma e torna in pagina quando il prodotto rientra. La fase 2 è in corso.",
+    "learned": "Un solo segnale di stock può cambiare una pagina intera, se tutti i sistemi gli danno lo stesso significato."
+   }
+  },
+  "it": {
+   "title": "Notify Me",
+   "metric": "Una pagina esaurita che trattiene il cliente invece di perderlo.",
+   "line": [
+    "Notify Me",
+    "Prada"
+   ],
+   "schema": {
+    "nodes": [
+     {
+      "kind": "OMS",
+      "does": "Il segnale di stock in tempo reale."
+     },
+     {
+      "kind": "PIM",
+      "does": "Logica del pulsante e flag di disponibilità, SKU per SKU."
+     },
+     {
+      "kind": "Commerce",
+      "does": "Trasforma Aggiungi al carrello in Notify Me in pagina prodotto."
+     },
+     {
+      "kind": "CRM",
+      "does": "Raccoglie la richiesta, la conferma e la tiene fino a quattro settimane."
+     },
+     {
+      "kind": "Cliente",
+      "does": "Di nuovo nel funnel appena il prodotto rientra."
+     }
+    ],
+    "hops": [
+     "esaurito / di nuovo disponibile",
+     "stato del pulsante per SKU",
+     "un’iscrizione",
+     "conferma, poi rientro"
+    ],
+    "note": "Un solo segnale di stock in tempo reale guida il cambio, così una pagina esaurita raccoglie domanda invece di perderla."
+   }
+  }
+ },
+ {
+  "id": "04",
+  "brand": "Prada",
+  "title": "AI Size Advisor",
+  "metric": "The right size, suggested on the product page.",
+  "line": [
+   "AI Size Advisor",
+   "Prada"
+  ],
+  "object": "fit",
+  "poster": "AI Size Advisor",
+  "bg": "#f2c14e",
+  "ink": "#1a1816",
+  "flow": [
+   "Akeneo",
+   "Size AI partner",
+   "PDP widget",
+   "Analytics"
+  ],
+  "schema": {
+   "nodes": [
+    {
+     "name": "Akeneo",
+     "kind": "PIM",
+     "does": "Size and fit attributes per product and category: measurements, fit, construction."
+    },
+    {
+     "name": "Size AI partner",
+     "kind": "Fit AI",
+     "does": "Matches that data with the customer’s own measurements."
+    },
+    {
+     "name": "PDP widget",
+     "kind": "Commerce",
+     "does": "The recommended size, in real time, on the product page."
+    },
+    {
+     "name": "Google Analytics",
+     "kind": "Analytics",
+     "does": "Measures usage and conversion."
+    }
+   ],
+   "hops": [
+    "size and fit data",
+    "recommended size",
+    "usage events"
+   ],
+   "note": "The recommendation is only as good as the fit data behind it, which is why the work starts in the PIM."
+  },
+  "copy": {
+   "en": {
+    "context": "Size doubt is one of the main reasons customers hesitate before checkout and send items back, above all in footwear and tailoring. An AI size-recommendation service on Prada, Miu Miu and Church’s product pages suggests a size from the customer’s own measurements.",
+    "role": "I owned the size and fit data in the PIM that the service reads, within a team of catalog, front-end and an external size-recommendation partner.",
+    "did": [
+     [
+      "Structured",
+      "Organised size and fit attributes per brand and category: measurements, fit and construction."
+     ],
+     [
+      "Analysed",
+      "Studied footwear returns to build size and fit evidence for the product team."
+     ],
+     [
+      "Aligned",
+      "Kept catalog and front-end aligned on the size picker, so the advice and the page agree."
+     ]
+    ],
+    "outcome": "The recommendation appears in real time on the product page, and the service is being extended to footwear.",
+    "learned": "An AI recommendation is only as precise as the fit data you give it."
+   },
+   "it": {
+    "context": "Il dubbio sulla taglia è uno dei motivi principali per cui i clienti esitano prima del checkout e restituiscono i prodotti, soprattutto in calzature e sartoria. Un servizio di raccomandazione taglia basato su AI, sulle pagine prodotto Prada, Miu Miu e Church’s, suggerisce una taglia a partire dalle misure del cliente.",
+    "role": "Ho seguito i dati di taglia e vestibilità nel PIM che il servizio legge, in un team con catalogo, front-end e un partner esterno di raccomandazione taglia.",
+    "did": [
+     [
+      "Strutturato",
+      "Ho organizzato gli attributi di taglia e vestibilità per brand e categoria: misure, fit e costruzione."
+     ],
+     [
+      "Analizzato",
+      "Ho studiato i resi delle calzature per costruire evidenze di taglia e fit per il team prodotto."
+     ],
+     [
+      "Allineato",
+      "Ho tenuto allineati catalogo e front-end sul selettore taglia, perché consiglio e pagina dicano la stessa cosa."
+     ]
+    ],
+    "outcome": "La raccomandazione appare in tempo reale in pagina prodotto, e il servizio si sta estendendo alle calzature.",
+    "learned": "Una raccomandazione AI è precisa quanto i dati di vestibilità che le dai."
+   }
+  },
+  "it": {
+   "title": "AI Size Advisor",
+   "metric": "La taglia giusta, suggerita in pagina prodotto.",
+   "line": [
+    "AI Size Advisor",
+    "Prada"
+   ],
+   "schema": {
+    "nodes": [
+     {
+      "kind": "PIM",
+      "does": "Attributi di taglia e vestibilità per prodotto e categoria: misure, fit, costruzione."
+     },
+     {
+      "kind": "AI taglie",
+      "does": "Confronta quei dati con le misure del cliente."
+     },
+     {
+      "kind": "Commerce",
+      "does": "La taglia consigliata, in tempo reale, in pagina prodotto."
+     },
+     {
+      "kind": "Analytics",
+      "does": "Misura l’uso e le conversioni."
+     }
+    ],
+    "hops": [
+     "dati di taglia e fit",
+     "taglia consigliata",
+     "eventi d’uso"
+    ],
+    "note": "La raccomandazione vale quanto i dati di vestibilità dietro, per questo il lavoro parte dal PIM."
+   }
+  }
+ },
+ {
+  "id": "05",
+  "brand": "Prada",
+  "title": "Virtual Try-⁠On for Eyewear",
+  "metric": "Try the frame on your face before you buy it.",
+  "line": [
+   "Virtual Try-On",
+   "Prada"
+  ],
+  "object": "glasses",
+  "poster": "Virtual Try-On",
+  "bg": "#efe4d0",
+  "ink": "#1a1816",
+  "flow": [
+   "Akeneo",
+   "PDP",
+   "Try-on engine",
+   "Camera"
+  ],
+  "schema": {
+   "nodes": [
+    {
+     "name": "Akeneo",
+     "kind": "PIM",
+     "does": "Eligibility tags at category and SKU level."
+    },
+    {
+     "name": "E-commerce",
+     "kind": "Commerce",
+     "does": "Turns the try-on on, product by product."
+    },
+    {
+     "name": "Try-on engine",
+     "kind": "Computer vision",
+     "does": "Lays the frame over the face, in real time."
+    },
+    {
+     "name": "Camera",
+     "kind": "Customer",
+     "does": "Sees the fit before buying, without leaving the page."
+    }
+   ],
+   "hops": [
+    "eligible SKUs",
+    "camera on, frame chosen",
+    "live overlay"
+   ],
+   "note": "Eligibility is data, not code: a new frame joins the try-on by being tagged in the PIM."
+  },
+  "copy": {
+   "en": {
+    "context": "Eyewear is one of the categories where customers hesitate most online: the doubt is about how the frame looks on their face. A live try-on on the Prada eyewear product page overlays the chosen frame on the camera feed, in the browser.",
+    "role": "I owned the catalog side: which products are eligible for the try-on and how that is managed in the PIM, within a team of e-commerce, IT and the computer-vision partner.",
+    "did": [
+     [
+      "Tagged",
+      "Set eligibility at category and SKU level in the PIM."
+     ],
+     [
+      "Defined",
+      "Specified the activation rules the e-commerce platform reads, product by product."
+     ],
+     [
+      "Checked",
+      "Verified that tagged frames turn the try-on on in the page, without extra development."
+     ]
+    ],
+    "outcome": "A new frame joins the try-on by being tagged in the PIM: eligibility is data, not code.",
+    "learned": "The best feature switch is one the business can flip in the data."
+   },
+   "it": {
+    "context": "Gli occhiali sono una delle categorie in cui online si esita di più: il dubbio è come sta la montatura sul proprio viso. Un try-on dal vivo sulla pagina prodotto degli occhiali Prada sovrappone la montatura scelta all’immagine della fotocamera, nel browser.",
+    "role": "Ho seguito la parte catalogo: quali prodotti sono abilitati al try-on e come lo si gestisce nel PIM, in un team con e-commerce, IT e il partner di computer vision.",
+    "did": [
+     [
+      "Taggato",
+      "Ho impostato l’abilitazione a livello di categoria e di SKU nel PIM."
+     ],
+     [
+      "Definito",
+      "Ho specificato le regole di attivazione che la piattaforma e-commerce legge, prodotto per prodotto."
+     ],
+     [
+      "Verificato",
+      "Ho controllato che le montature taggate attivassero il try-on in pagina, senza sviluppi in più."
+     ]
+    ],
+    "outcome": "Una nuova montatura entra nel try-on con un tag nel PIM: l’abilitazione è un dato, non codice.",
+    "learned": "L’interruttore migliore è quello che il business può accendere nei dati."
+   }
+  },
+  "it": {
+   "title": "Virtual Try-On per occhiali",
+   "metric": "Prova la montatura sul tuo viso prima di comprarla.",
+   "line": [
+    "Virtual Try-On",
+    "Prada"
+   ],
+   "schema": {
+    "nodes": [
+     {
+      "kind": "PIM",
+      "does": "Tag di abilitazione a livello di categoria e SKU."
+     },
+     {
+      "kind": "Commerce",
+      "does": "Accende il try-on, prodotto per prodotto."
+     },
+     {
+      "kind": "Computer vision",
+      "does": "Sovrappone la montatura al viso, in tempo reale."
+     },
+     {
+      "kind": "Cliente",
+      "does": "Vede come sta prima di comprare, senza lasciare la pagina."
+     }
+    ],
+    "hops": [
+     "SKU abilitati",
+     "fotocamera accesa, montatura scelta",
+     "sovrapposizione dal vivo"
+    ],
+    "note": "L’abilitazione è un dato, non codice: una nuova montatura entra nel try-on con un tag nel PIM."
+   }
+  }
+ },
+ {
+  "id": "13a",
+  "brand": "Miu Miu",
+  "title": "Custom Studio",
+  "metric": "Made-to-Order, configured on the product page.",
+  "line": [
+   "Custom Studio",
+   "Miu Miu"
+  ],
+  "object": "shoes",
+  "poster": "Custom Studio",
+  "bg": "#c94f7c",
+  "ink": "#fff0f4",
+  "flow": [
+   "Akeneo",
+   "Configurator",
+   "Order flow",
+   "Atelier"
+  ],
+  "schema": {
+   "nodes": [
+    {
+     "name": "Akeneo",
+     "kind": "PIM",
+     "does": "The personalisation schema and eligibility rules, per product and season."
+    },
+    {
+     "name": "PDP configurator",
+     "kind": "Commerce",
+     "does": "Shows only valid combinations, one choice at a time."
+    },
+    {
+     "name": "Order flow",
+     "kind": "Commerce",
+     "does": "Carries the configuration with the order."
+    },
+    {
+     "name": "Made-to-Order",
+     "kind": "Merchandising",
+     "does": "Production handoff and fulfilment."
+    }
+   ],
+   "hops": [
+    "options and rules",
+    "a confirmed configuration",
+    "the configuration, as entered"
+   ],
+   "key": 2,
+   "note": "Configuration data flows from the PIM through to production without manual re-entry."
+  },
+  "copy": {
+   "en": {
+    "context": "Miu Miu’s Made-to-Order service used to live in the boutique. Custom Studio brings it online: customers personalise selected pieces step by step on the product page.",
+    "role": "I owned the personalisation data in the PIM: the options, the eligibility rules and how they reach the configurator, within a team of e-commerce, IT and merchandising.",
+    "did": [
+     [
+      "Modelled",
+      "Set up the personalisation attributes for each eligible product and season."
+     ],
+     [
+      "Constrained",
+      "Defined the rules so the page only shows combinations that can be made."
+     ],
+     [
+      "Connected",
+      "Followed the configuration from the page to the order, so production receives it as entered."
+     ]
+    ],
+    "outcome": "The service is available online, and the configuration flows from the PIM to production without manual re-entry.",
+    "learned": "Personalisation online is mostly about saying no to the combinations that can’t be made."
+   },
+   "it": {
+    "context": "Il servizio Made-to-Order di Miu Miu viveva in boutique. Custom Studio lo porta online: il cliente personalizza alcuni capi passo dopo passo, in pagina prodotto.",
+    "role": "Ho seguito i dati di personalizzazione nel PIM: le opzioni, le regole di abilitazione e come arrivano al configuratore, in un team con e-commerce, IT e merchandising.",
+    "did": [
+     [
+      "Modellato",
+      "Ho impostato gli attributi di personalizzazione per ogni prodotto e stagione abilitati."
+     ],
+     [
+      "Vincolato",
+      "Ho definito le regole perché la pagina mostri solo combinazioni realizzabili."
+     ],
+     [
+      "Collegato",
+      "Ho seguito la configurazione dalla pagina all’ordine, perché la produzione la riceva così come è stata inserita."
+     ]
+    ],
+    "outcome": "Il servizio è disponibile online, e la configurazione passa dal PIM alla produzione senza reinserimenti manuali.",
+    "learned": "Personalizzare online significa soprattutto dire no alle combinazioni che non si possono produrre."
+   }
+  },
+  "it": {
+   "title": "Custom Studio",
+   "metric": "Made-to-Order, configurato in pagina prodotto.",
+   "line": [
+    "Custom Studio",
+    "Miu Miu"
+   ],
+   "schema": {
+    "nodes": [
+     {
+      "kind": "PIM",
+      "does": "Lo schema di personalizzazione e le regole di abilitazione, per prodotto e stagione."
+     },
+     {
+      "kind": "Commerce",
+      "does": "Mostra solo le combinazioni valide, una scelta alla volta."
+     },
+     {
+      "kind": "Commerce",
+      "does": "Porta la configurazione con l’ordine."
+     },
+     {
+      "kind": "Merchandising",
+      "does": "Passaggio alla produzione ed evasione."
+     }
+    ],
+    "hops": [
+     "opzioni e regole",
+     "una configurazione confermata",
+     "la configurazione, così come inserita"
+    ],
+    "note": "I dati di configurazione passano dal PIM alla produzione senza reinserimenti manuali."
+   }
+  }
+ },
+ {
+  "id": "ro03",
+  "brand": "Rick Owens",
+  "title": "Email Marketing Campaigns",
+  "metric": "Three FW24 moments, end to end.",
+  "line": [
+   "Email Marketing",
+   "3 sends"
+  ],
+  "object": "post",
+  "poster": "Email Marketing",
+  "bg": "#b4a3e0",
+  "ink": "#1a1816",
+  "flow": [
+   "Customer data",
+   "Mailchimp",
+   "Inbox"
+  ],
+  "schema": {
+   "nodes": [
+    {
+     "name": "Customer database",
+     "kind": "Data",
+     "does": "Purchase history, engagement, geography."
+    },
+    {
+     "name": "Mailchimp",
+     "kind": "CRM",
+     "does": "Segments, layout, copy and send timing."
+    },
+    {
+     "name": "Inbox",
+     "kind": "Customer",
+     "does": "One defined audience, message and goal per send."
+    },
+    {
+     "name": "Mailchimp reports",
+     "kind": "Analytics",
+     "does": "Every send tracked from open rate to clicks."
+    }
+   ],
+   "hops": [
+    "targeting data",
+    "the campaign",
+    "opens and clicks"
+   ],
+   "note": "Each list was cut by what the customer had bought, opened and where they live, so every send reached its own audience."
+  },
+  "copy": {
+   "en": {
+    "context": "At Rick Owens the online store ran on a largely manual setup. Email was the main way to reach customers at the key moments of the season.",
+    "role": "As E-commerce Specialist intern I segmented the customer and prospect database and built three FW24 campaigns in Mailchimp, within the e-commerce team.",
+    "did": [
+     [
+      "Segmented",
+      "Cut the lists by purchase history, engagement and geography."
+     ],
+     [
+      "Built",
+      "Set layout, copy and send timing for each moment: private sale, collaboration launch, last call."
+     ],
+     [
+      "Tracked",
+      "Followed every send from open rate to clicks."
+     ]
+    ],
+    "outcome": "Each campaign went out with its own audience, message and goal.",
+    "learned": "The list you send to matters more than the subject line."
+   },
+   "it": {
+    "context": "Da Rick Owens lo store online funzionava in gran parte a mano. L’email era il modo principale per raggiungere i clienti nei momenti chiave della stagione.",
+    "role": "Come E-commerce Specialist intern ho segmentato il database di clienti e prospect e costruito tre campagne FW24 in Mailchimp, nel team e-commerce.",
+    "did": [
+     [
+      "Segmentato",
+      "Ho diviso le liste per storico acquisti, engagement e area geografica."
+     ],
+     [
+      "Costruito",
+      "Ho impostato layout, testi e tempi di invio per ogni momento: private sale, lancio della collaborazione, ultima chiamata."
+     ],
+     [
+      "Monitorato",
+      "Ho seguito ogni invio dal tasso di apertura ai clic."
+     ]
+    ],
+    "outcome": "Ogni campagna è partita con il suo pubblico, il suo messaggio e il suo obiettivo.",
+    "learned": "Conta più la lista a cui mandi che l’oggetto della mail."
+   }
+  },
+  "it": {
+   "title": "Campagne email marketing",
+   "metric": "Tre momenti FW24, dall’inizio alla fine.",
+   "line": [
+    "Email Marketing",
+    "3 invii"
+   ],
+   "schema": {
+    "nodes": [
+     {
+      "kind": "Dati",
+      "does": "Storico acquisti, engagement, area geografica."
+     },
+     {
+      "kind": "CRM",
+      "does": "Segmenti, layout, testi e tempi di invio."
+     },
+     {
+      "kind": "Cliente",
+      "does": "Un pubblico, un messaggio e un obiettivo per invio."
+     },
+     {
+      "kind": "Analytics",
+      "does": "Ogni invio seguito dal tasso di apertura ai clic."
+     }
+    ],
+    "hops": [
+     "dati di targeting",
+     "la campagna",
+     "aperture e clic"
+    ],
+    "note": "Ogni lista è stata tagliata per cosa il cliente aveva comprato, aperto e dove vive, così ogni invio ha raggiunto il suo pubblico."
+   }
+  }
+ }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "staff",
+    "hidden": true,
+    "label": "Staff only",
+    "title": "Behind the counter",
+    "plate": "room-retro.jpg",
+    "from": "belt",
+    "spots": [
+      {
+        "x": 34.29,
+        "y": 22.39,
+        "w": 6.84,
+        "h": 22.96,
+        "label": "Curriculum vitae",
+        "href": "CV (Portfolio)/Leonardo_Novelli_CV_EN.pdf"
+      },
+      {
+        "x": 43.71,
+        "y": 22.17,
+        "w": 6.9,
+        "h": 23.18,
+        "label": "Reference letter",
+        "href": "Reccomendation Letter/LEONARDO_OWIT.pdf"
+      },
+      {
+        "x": 53.29,
+        "y": 21.95,
+        "w": 7.05,
+        "h": 23.4,
+        "label": "The road here",
+        "run": "career"
+      }
+    ],
+    "aspect": 2.4
+  },
+  {
+    "id": "stock",
+    "label": "Stockroom",
+    "title": "Back of house",
+    "plate": "room-stock.jpg",
+    "from": "belt",
+    "spots": [
+      {
+        "x": 43.5,
+        "y": 30,
+        "w": 13,
+        "h": 33,
+        "label": "PIM migration",
+        "run": "case:pim"
+      },
+      {
+        "x": 67,
+        "y": 12,
+        "w": 15,
+        "h": 26,
+        "label": "Marketplace set-up",
+        "run": "case:mkt"
+      },
+      {
+        "x": 67,
+        "y": 44,
+        "w": 15,
+        "h": 26,
+        "label": "Sorting tool",
+        "run": "case:sort"
+      },
+      {
+        "x": 18,
+        "y": 12,
+        "w": 15,
+        "h": 26,
+        "label": "Versace integration",
+        "run": "case:vrs"
+      },
+      {
+        "x": 26.5,
+        "y": 67.5,
+        "w": 7.5,
+        "h": 13,
+        "label": "Pull a product",
+        "run": "panel:enrich"
+      }
+    ],
+    "aspect": 2.4,
+    "start": 32
+  },
+  {
+    "id": "fitting",
+    "label": "Fitting room",
+    "title": "Try it before you buy it",
+    "plate": "room-fitting.jpg",
+    "from": "belt",
+    "spots": [
+      {
+        "x": 43.3,
+        "y": 15.04,
+        "w": 13.42,
+        "h": 66.48,
+        "label": "Virtual Try-On",
+        "run": "case:05"
+      },
+      {
+        "x": 26.36,
+        "y": 12.97,
+        "w": 5.47,
+        "h": 56.62,
+        "label": "AI Size Advisor",
+        "run": "case:04"
+      }
+    ],
+    "aspect": 2.4,
+    "door": false,
+    "hidden": true
+  },
+  {
+    "id": "window",
+    "label": "The window",
+    "title": "This season's window",
+    "plate": "room-showcase.jpg",
+    "from": "street",
+    "spots": [
+      {
+        "x": 29.14,
+        "y": 41.34,
+        "w": 8.82,
+        "h": 28.61,
+        "label": "Custom Studio",
+        "run": "belt:4"
+      },
+      {
+        "x": 46.39,
+        "y": 41.34,
+        "w": 8.78,
+        "h": 28.61,
+        "label": "Virtual Try-On",
+        "run": "belt:3"
+      },
+      {
+        "x": 62.05,
+        "y": 41.34,
+        "w": 8.82,
+        "h": 28.61,
+        "label": "Email Marketing",
+        "run": "belt:7"
+      }
+    ],
+    "aspect": 2.4,
+    "door": false,
+    "hidden": true
+  }
+]
